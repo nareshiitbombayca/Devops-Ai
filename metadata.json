@@ -1,0 +1,5 @@
+{
+  "name": "DevOps AI Assistant",
+  "description": "An AI-powered chatbot designed to assist DevOps teams by providing real-time solutions, scripts, and suggestions for CI/CD, cloud deployments, and system monitoring.",
+  "requestFramePermissions": []
+}
