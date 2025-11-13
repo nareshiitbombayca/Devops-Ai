@@ -9,3 +9,9 @@ export interface Message {
   sender: Sender;
   content: string;
 }
+
+export interface Conversation {
+  id: string;
+  title: string;
+  messages: Message[];
+}
